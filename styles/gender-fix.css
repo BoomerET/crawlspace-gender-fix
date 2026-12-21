@@ -1,13 +1,17 @@
-/* Keep the Gender dropdown readable whatever colors the sheet uses:
-   dark text on a light list.  The chosen option keeps dark text too, because
-   some browsers draw their own pale highlight behind it. */
-select.crawlspace-gender-fix option,
-select.crawlspace-gender-fix option:checked,
-select.crawlspace-gender-fix option:hover {
-  color: #1b1b1b !important;
+/* Keep the Gender dropdown readable whatever colors the sheet uses.
+   Firefox paints the highlighted row in an open list with its own white text,
+   so the highlighted row needs a dark background, not a pale one.
+   color-scheme: light makes the browser use its normal light list and dark-blue highlight. */
+select.crawlspace-gender-fix {
+  color-scheme: light;
+}
+select.crawlspace-gender-fix option {
+  color: #1b1b1b;
   background-color: #ffffff;
 }
 select.crawlspace-gender-fix option:checked {
-  background-color: #cfe0f0 !important;
-  font-weight: bold;
+  color: #ffffff;
+  background-color: #2b5d8a;
+  /* Firefox sometimes ignores background-color on the chosen option; an inset shadow it honors. */
+  box-shadow: 0 0 0 100px #2b5d8a inset;
 }
