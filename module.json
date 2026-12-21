@@ -1,7 +1,7 @@
 {
   "id": "crawlspace-gender-fix",
   "title": "CrawlSpace Gender Fix",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "compatibility": {
     "minimum": "14",
     "verified": "14"
@@ -18,10 +18,20 @@
   ],
   "url": "https://github.com/BoomerET/crawlspace-gender-fix",
   "manifest": "https://github.com/BoomerET/crawlspace-gender-fix/releases/latest/download/module.json",
-  "download": "https://github.com/BoomerET/crawlspace-gender-fix/releases/download/v0.1.0/module.zip",
-  "esmodules": ["scripts/main.js"],
+  "download": "https://github.com/BoomerET/crawlspace-gender-fix/releases/download/v0.1.1/module.zip",
+  "esmodules": [
+    "scripts/main.js"
+  ],
   "relationships": {
-    "systems": [{ "id": "crawlspace", "type": "system" }]
+    "systems": [
+      {
+        "id": "crawlspace",
+        "type": "system"
+      }
+    ]
   },
-  "flags": {}
+  "flags": {},
+  "styles": [
+    "styles/gender-fix.css"
+  ]
 }

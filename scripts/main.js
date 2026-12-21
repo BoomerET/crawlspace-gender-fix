@@ -16,6 +16,7 @@ Hooks.on("renderActorSheetV2", (app, element) => {
 
   const select = document.createElement("select");
   select.name = FIELD;
+  select.classList.add(MODULE_ID);
   select.disabled = !app.isEditable;
   select.add(new Option("", ""));
   for (const choice of CHOICES) select.add(new Option(choice, choice, false, current === choice));

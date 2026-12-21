@@ -1,0 +1,11 @@
+/* Keep the Gender dropdown readable whatever colors the sheet uses:
+   dark text on a light list, and a clear highlight for the hovered or chosen option. */
+select.crawlspace-gender-fix option {
+  color: #1b1b1b;
+  background-color: #ffffff;
+}
+select.crawlspace-gender-fix option:checked,
+select.crawlspace-gender-fix option:hover {
+  color: #ffffff;
+  background-color: #2b5d8a;
+}
